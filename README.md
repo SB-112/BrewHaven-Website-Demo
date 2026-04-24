@@ -1,2 +1,3 @@
 # BrewHaven-Website-Demo
-This is a Website Demo Project for an Imaginary Business
+This is a demo website created for practice using HTML, CSS, and JavaScript.
+Brew Haven is a fictional business.
